@@ -1,4 +1,171 @@
 
 # cargo-vet audits file
 
-[audits]
+[[audits.equivalent]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "1.0.2 -> 1.0.3"
+
+[[audits.form_urlencoded]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "1.2.2 -> 1.2.3"
+
+[[audits.hashbrown]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "0.17.1 -> 0.17.2"
+
+[[audits.icu_normalizer_data]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "2.1.1 -> 2.4.0"
+
+[[audits.idna]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "0.3.0 -> 0.4.0"
+
+[[audits.idna_adapter]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "1.2.1 -> 1.2.2"
+
+[[audits.litemap]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "0.8.0 -> 0.8.3"
+
+[[audits.potential_utf]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "0.1.4 -> 0.1.6"
+
+[[audits.proc-macro2]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "1.0.106 -> 1.0.107"
+
+[[audits.psl]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "2.1.276 -> 2.1.277"
+
+[[audits.psl]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "2.1.277 -> 2.1.278"
+
+[[audits.psl-types]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+version = "2.0.11"
+
+[[audits.publicsuffix]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+version = "2.3.0"
+
+[[audits.stable_deref_trait]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "1.2.0 -> 1.2.1"
+
+[[audits.synstructure]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "0.13.2 -> 0.14.0"
+
+[[audits.zerofrom]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "0.1.6 -> 0.1.8"
+
+[[audits.zerofrom-derive]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "0.1.6 -> 0.1.8"
+
+[[trusted.hashbrown]]
+criteria = "safe-to-deploy"
+user-id = 55123
+start = "2025-04-30"
+end = "2027-12-18"
+
+[[trusted.indexmap]]
+criteria = "safe-to-deploy"
+user-id = 539
+start = "2020-01-15"
+end = "2027-12-16"
+
+[[trusted.memchr]]
+criteria = "safe-to-deploy"
+user-id = 189 # Andrew Gallant (BurntSushi)
+start = "2019-07-07"
+end = "2027-12-21"
+
+[[trusted.serde]]
+criteria = "safe-to-deploy"
+user-id = 3618
+start = "2019-03-01"
+end = "2027-12-10"
+
+[[trusted.serde_core]]
+criteria = "safe-to-deploy"
+user-id = 3618
+start = "2025-09-13"
+end = "2027-12-10"
+
+[[trusted.serde_derive]]
+criteria = "safe-to-deploy"
+user-id = 3618
+start = "2019-03-01"
+end = "2027-12-10"
+
+[[trusted.serde_spanned]]
+criteria = "safe-to-deploy"
+user-id = 6743
+start = "2023-01-20"
+end = "2027-12-13"
+
+[[trusted.syn]]
+criteria = "safe-to-deploy"
+user-id = 3618
+start = "2019-03-01"
+end = "2027-12-10"
+
+[[trusted.toml]]
+criteria = "safe-to-deploy"
+user-id = 6743
+start = "2022-12-14"
+end = "2027-12-13"
+
+[[trusted.toml_datetime]]
+criteria = "safe-to-deploy"
+user-id = 6743
+start = "2022-10-21"
+end = "2027-12-13"
+
+[[trusted.toml_parser]]
+criteria = "safe-to-deploy"
+user-id = 6743
+start = "2025-07-08"
+end = "2027-12-13"
+
+[[trusted.toml_writer]]
+criteria = "safe-to-deploy"
+user-id = 6743
+start = "2025-07-08"
+end = "2027-12-13"
+
+[[trusted.unicode-security]]
+criteria = "safe-to-deploy"
+user-id = 1139 # Manish Goregaokar (Manishearth)
+start = "2020-01-01"
+end = "2027-12-13"
+
+[[trusted.winnow]]
+criteria = "safe-to-deploy"
+user-id = 6743
+start = "2023-02-22"
+end = "2027-12-13"

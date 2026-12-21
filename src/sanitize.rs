@@ -32,9 +32,9 @@ pub(crate) fn sanitize(
         // 英数字は1文字1バイトのため.lenで文字数となる
         if text.len() <= max_chars {
             return Ok(text);
-        } else {
-            return Err(BenibanaError::TooLong);
         }
+
+        return Err(BenibanaError::TooLong);
     }
 
     let res_text = check_grapheme(text, max_chars)?;
