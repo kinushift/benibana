@@ -70,7 +70,7 @@ pub(crate) fn check_grapheme(text: String, max_chars: usize) -> Result<String, B
 
         let mut prev_scalar: char = '\0';
         // variation_selector = Variation Selector(異体字セレクタ)、2つ連続で並んでいる場合エラーとなる。また、初期値をtrueにすることで初めの文字がvsの場合も弾くことができる
-        let mut prev_variantion_selector = true;
+        let mut prev_variation_selector = true;
         // joiner = (zwj & zwnj) = ゼロ幅非接合子2つ、ZWJ ・ ZWNJが隣り合う、または同じもの同士が隣り合う場合、どちらでもエラーとなる。trueに関してはvsと同じ理由
         let mut prev_joiner = true;
 
@@ -79,11 +79,11 @@ pub(crate) fn check_grapheme(text: String, max_chars: usize) -> Result<String, B
             // 漢字の後ろでしか使用できない異体字セレクタであるか
             let is_ivs = matches!(c, '\u{E0100}'..='\u{E01EF}');
             // is_ivsを含むいずれかの異体字セレクタであるか
-            let is_variantion_selector = is_ivs || matches!(c, '\u{FE00}'..='\u{FE0F}');
+            let is_variation_selector = is_ivs || matches!(c, '\u{FE00}'..='\u{FE0F}');
 
             let is_joiner = matches!(c, '\u{200C}' | '\u{200D}');
 
-            if is_variantion_selector && prev_variantion_selector {
+            if is_variation_selector && prev_variation_selector {
                 return Err(BenibanaError::InvalidCharacter);
             }
 
@@ -96,7 +96,7 @@ pub(crate) fn check_grapheme(text: String, max_chars: usize) -> Result<String, B
             }
 
             prev_scalar = c;
-            prev_variantion_selector = is_variantion_selector;
+            prev_variation_selector = is_variation_selector;
             prev_joiner = is_joiner;
         }
     }
