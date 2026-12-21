@@ -65,7 +65,7 @@ pub fn sanitize_nfkc_jp_text(text: String, max_chars: usize) -> Result<String, B
 
 ## 依存
 - memchr ・ unicode-segmentation ・ unicode-normalization　・ tinyvec(unicode-normalizationの依存) の4つ
-- `Cargo.lock` をコミットして、依存のバージョンを固定し、`cargo audit` ・ `cargo vet` で確認しています。
+- `Cargo.lock` をコミットして、依存のバージョンを固定し、`cargo deny` ・ `cargo audit` ・ `cargo vet` で確認しています。
 
 ## テスト
 変更のたびに、蓄積したコーパスを引き継いで fuzzing を実行しています。

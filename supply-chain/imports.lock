@@ -1,6 +1,13 @@
 
 # cargo-vet imports lock
 
+[[publisher.memchr]]
+version = "2.8.4"
+when = "2026-12-06"
+user-id = 189
+user-login = "BurntSushi"
+user-name = "Andrew Gallant"
+
 [[publisher.unicode-normalization]]
 version = "0.1.26"
 when = "2026-10-16"
@@ -9,11 +16,13 @@ user-login = "Manishearth"
 user-name = "Manish Goregaokar"
 
 [[publisher.unicode-segmentation]]
-version = "1.13.3"
-when = "2026-06-01"
+version = "1.14.0"
+when = "2026-12-08"
 user-id = 1139
 user-login = "Manishearth"
 user-name = "Manish Goregaokar"
+
+[audits.bytecode-alliance.audits]
 
 [[audits.google.audits.tinyvec]]
 who = "Lukasz Anforowicz <lukasza@chromium.org>"

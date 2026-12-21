@@ -11,6 +11,7 @@ pub enum BenibanaError {
     TooLong,
     InvalidCharacter,
 }
+
 impl std::fmt::Display for BenibanaError {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         match self {
@@ -20,6 +21,7 @@ impl std::fmt::Display for BenibanaError {
         }
     }
 }
+
 impl std::error::Error for BenibanaError {}
 
 // 3つのタグ文字フラッグ
