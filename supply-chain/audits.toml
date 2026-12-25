@@ -1,6 +1,31 @@
 
 # cargo-vet audits file
 
+[[audits.askama]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "0.16.0 -> 0.16.1"
+
+[[audits.askama_derive]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "0.16.0 -> 0.16.1"
+
+[[audits.askama_macros]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "0.16.0 -> 0.16.1"
+
+[[audits.askama_parser]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "0.16.0 -> 0.16.1"
+
+[[audits.cargo_metadata]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "0.15.3 -> 0.17.0"
+
 [[audits.equivalent]]
 who = "kinushift <330168994+kinushift@users.noreply.github.com>"
 criteria = "safe-to-deploy"
@@ -36,6 +61,11 @@ who = "kinushift <330168994+kinushift@users.noreply.github.com>"
 criteria = "safe-to-deploy"
 delta = "0.8.0 -> 0.8.3"
 
+[[audits.postcard]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "1.1.3 -> 1.2.0"
+
 [[audits.potential_utf]]
 who = "kinushift <330168994+kinushift@users.noreply.github.com>"
 criteria = "safe-to-deploy"
@@ -66,6 +96,16 @@ who = "kinushift <330168994+kinushift@users.noreply.github.com>"
 criteria = "safe-to-deploy"
 version = "2.3.0"
 
+[[audits.smallvec]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "1.15.2 -> 1.16.6"
+
+[[audits.smallvec]]
+who = "kinushift <330168994+kinushift@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "1.16.6 -> 1.16.7"
+
 [[audits.stable_deref_trait]]
 who = "kinushift <330168994+kinushift@users.noreply.github.com>"
 criteria = "safe-to-deploy"
@@ -86,86 +126,488 @@ who = "kinushift <330168994+kinushift@users.noreply.github.com>"
 criteria = "safe-to-deploy"
 delta = "0.1.6 -> 0.1.8"
 
-[[trusted.hashbrown]]
+[[trusted.anstyle]]
+criteria = "safe-to-deploy"
+user-id = 6743
+start = "2022-05-18"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.anyhow]]
+criteria = "safe-to-deploy"
+user-id = 3618
+start = "2019-10-05"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.askama]]
+criteria = "safe-to-deploy"
+user-id = 4556
+start = "2020-01-15"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.async-trait]]
+criteria = "safe-to-deploy"
+user-id = 3618
+start = "2019-07-23"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.autocfg]]
+criteria = "safe-to-deploy"
+user-id = 539
+start = "2019-05-22"
+end = "2027-12-24"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.basic-toml]]
+criteria = "safe-to-deploy"
+user-id = 3618
+start = "2023-01-25"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.bytes]]
+criteria = "safe-to-deploy"
+user-id = 6741
+start = "2021-01-11"
+end = "2027-12-23"
+
+[[trusted.bytes]]
+criteria = "safe-to-deploy"
+user-id = 6741
+start = "2021-01-11"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.cargo-platform]]
 criteria = "safe-to-deploy"
 user-id = 55123
-start = "2025-04-30"
-end = "2027-12-18"
+start = "2023-07-13"
+end = "2027-12-24"
+notes = "rust-lang official"
+
+[[trusted.cfg-if]]
+criteria = "safe-to-deploy"
+user-id = 55123
+start = "2025-06-09"
+end = "2027-12-24"
+notes = "rust lang official"
+
+[[trusted.clap]]
+criteria = "safe-to-deploy"
+user-id = 6743
+start = "2021-12-08"
+end = "2027-12-24"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.clap_builder]]
+criteria = "safe-to-deploy"
+user-id = 6743
+start = "2023-03-28"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.clap_derive]]
+criteria = "safe-to-deploy"
+user-id = 6743
+start = "2021-12-08"
+end = "2027-12-24"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.clap_lex]]
+criteria = "safe-to-deploy"
+user-id = 6743
+start = "2022-04-15"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.displaydoc]]
+criteria = "safe-to-deploy"
+user-id = 1139 # Manish Goregaokar (Manishearth)
+start = "2024-06-20"
+end = "2027-12-24"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.errno]]
+criteria = "safe-to-deploy"
+user-id = 6825
+start = "2023-08-29"
+end = "2027-12-24"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.glob]]
+criteria = "safe-to-deploy"
+user-id = 55123
+start = "2023-01-06"
+end = "2027-12-24"
+notes = "rust lang official"
+
+[[trusted.hashbrown]]
+criteria = "safe-to-deploy"
+user-id = 2915
+start = "2019-04-02"
+end = "2027-12-24"
+
+[[trusted.icu_collections]]
+criteria = "safe-to-deploy"
+user-id = 166196
+start = "2023-01-26"
+end = "2027-12-24"
+notes = "ICU4X maintainer. mozilla trusted until 2026/06"
+
+[[trusted.icu_locale_core]]
+criteria = "safe-to-deploy"
+user-id = 166196
+start = "2025-05-07"
+end = "2027-12-24"
+notes = "ICU4X maintainer. mozilla trusted until 2026/06"
+
+[[trusted.icu_normalizer]]
+criteria = "safe-to-deploy"
+user-id = 166196
+start = "2023-01-26"
+end = "2027-12-24"
+notes = "ICU4X maintainer. mozilla trusted until 2026/06"
+
+[[trusted.icu_properties]]
+criteria = "safe-to-deploy"
+user-id = 166196
+start = "2023-01-26"
+end = "2027-12-24"
+notes = "ICU4X maintainer. mozilla trusted until 2026/06"
+
+[[trusted.icu_properties_data]]
+criteria = "safe-to-deploy"
+user-id = 166196
+start = "2023-11-16"
+end = "2027-12-24"
+notes = "ICU4X maintainer. mozilla trusted until 2026/06"
+
+[[trusted.icu_provider]]
+criteria = "safe-to-deploy"
+user-id = 166196
+start = "2022-10-08"
+end = "2027-12-24"
+notes = "ICU4X maintainer. mozilla trusted until 2026/06"
 
 [[trusted.indexmap]]
 criteria = "safe-to-deploy"
 user-id = 539
 start = "2020-01-15"
-end = "2027-12-16"
+end = "2027-12-24"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.itoa]]
+criteria = "safe-to-deploy"
+user-id = 3618
+start = "2019-05-02"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.js-sys]]
+criteria = "safe-to-deploy"
+user-id = 1
+start = "2019-03-04"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.libc]]
+criteria = "safe-to-deploy"
+user-id = 55123
+start = "2024-08-15"
+end = "2027-12-23"
+
+[[trusted.libc]]
+criteria = "safe-to-deploy"
+user-id = 55123
+start = "2024-08-15"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.libc]]
+criteria = "safe-to-deploy"
+trusted-publisher = "github:rust-lang/libc"
+start = "2026-10-02"
+end = "2027-12-24"
+notes = "rust-lang official CI"
+
+[[trusted.linux-raw-sys]]
+criteria = "safe-to-deploy"
+user-id = 6825
+start = "2021-06-12"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.log]]
+criteria = "safe-to-deploy"
+trusted-publisher = "github:rust-lang/log"
+start = "2026-10-30"
+end = "2027-12-24"
+notes = "bytecode-alliance trust"
 
 [[trusted.memchr]]
 criteria = "safe-to-deploy"
 user-id = 189 # Andrew Gallant (BurntSushi)
 start = "2019-07-07"
-end = "2027-12-21"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.rustc-hash]]
+criteria = "safe-to-deploy"
+trusted-publisher = "github:rust-lang/rustc-hash"
+start = "2026-12-04"
+end = "2027-12-24"
+notes = "rust-lang official CI"
+
+[[trusted.rustix]]
+criteria = "safe-to-deploy"
+user-id = 6825
+start = "2021-10-29"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.rustversion]]
+criteria = "safe-to-deploy"
+user-id = 3618
+start = "2019-07-08"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
 
 [[trusted.serde]]
 criteria = "safe-to-deploy"
 user-id = 3618
 start = "2019-03-01"
-end = "2027-12-10"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
 
 [[trusted.serde_core]]
 criteria = "safe-to-deploy"
 user-id = 3618
 start = "2025-09-13"
-end = "2027-12-10"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
 
 [[trusted.serde_derive]]
 criteria = "safe-to-deploy"
 user-id = 3618
 start = "2019-03-01"
-end = "2027-12-10"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.serde_json]]
+criteria = "safe-to-deploy"
+user-id = 3618
+start = "2019-02-28"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
 
 [[trusted.serde_spanned]]
 criteria = "safe-to-deploy"
 user-id = 6743
 start = "2023-01-20"
-end = "2027-12-13"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.slab]]
+criteria = "safe-to-deploy"
+user-id = 6741
+start = "2021-10-13"
+end = "2027-12-24"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.smallvec]]
+criteria = "safe-to-deploy"
+user-id = 2017
+start = "2019-10-28"
+end = "2027-12-24"
+notes = "mozilla trust"
 
 [[trusted.syn]]
 criteria = "safe-to-deploy"
 user-id = 3618
 start = "2019-03-01"
-end = "2027-12-10"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.target-lexicon]]
+criteria = "safe-to-deploy"
+user-id = 6825
+start = "2019-03-06"
+end = "2027-12-24"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.termcolor]]
+criteria = "safe-to-deploy"
+user-id = 189 # Andrew Gallant (BurntSushi)
+start = "2019-06-04"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.thiserror]]
+criteria = "safe-to-deploy"
+user-id = 3618
+start = "2019-10-09"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.thiserror-impl]]
+criteria = "safe-to-deploy"
+user-id = 3618
+start = "2019-10-09"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.tinystr]]
+criteria = "safe-to-deploy"
+user-id = 166196
+start = "2023-01-26"
+end = "2027-12-24"
+notes = "ICU4X maintainer. mozilla trusted until 2026/06"
 
 [[trusted.toml]]
 criteria = "safe-to-deploy"
 user-id = 6743
 start = "2022-12-14"
-end = "2027-12-13"
+end = "2027-12-24"
+notes = "mozilla and bytecode-alliance trust"
 
 [[trusted.toml_datetime]]
 criteria = "safe-to-deploy"
 user-id = 6743
 start = "2022-10-21"
-end = "2027-12-13"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
 
 [[trusted.toml_parser]]
 criteria = "safe-to-deploy"
 user-id = 6743
 start = "2025-07-08"
-end = "2027-12-13"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
 
 [[trusted.toml_writer]]
 criteria = "safe-to-deploy"
 user-id = 6743
 start = "2025-07-08"
-end = "2027-12-13"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.unicode-ident]]
+criteria = "safe-to-deploy"
+user-id = 3618
+start = "2021-10-02"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.unicode-script]]
+criteria = "safe-to-deploy"
+user-id = 1139 # Manish Goregaokar (Manishearth)
+start = "2020-01-02"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
 
 [[trusted.unicode-security]]
 criteria = "safe-to-deploy"
 user-id = 1139 # Manish Goregaokar (Manishearth)
 start = "2020-01-01"
-end = "2027-12-13"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.unicode-width]]
+criteria = "safe-to-deploy"
+user-id = 1139 # Manish Goregaokar (Manishearth)
+start = "2019-12-05"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.url]]
+criteria = "safe-to-deploy"
+user-id = 1139 # Manish Goregaokar (Manishearth)
+start = "2021-02-18"
+end = "2027-12-24"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.winapi-util]]
+criteria = "safe-to-deploy"
+user-id = 189 # Andrew Gallant (BurntSushi)
+start = "2020-01-11"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.windows-link]]
+criteria = "safe-to-deploy"
+user-id = 64539
+start = "2024-07-17"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.windows-sys]]
+criteria = "safe-to-deploy"
+user-id = 64539
+start = "2021-11-15"
+end = "2027-12-23"
 
 [[trusted.winnow]]
 criteria = "safe-to-deploy"
 user-id = 6743
 start = "2023-02-22"
-end = "2027-12-13"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.writeable]]
+criteria = "safe-to-deploy"
+user-id = 1139 # Manish Goregaokar (Manishearth)
+start = "2021-11-01"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
+
+[[trusted.writeable]]
+criteria = "safe-to-deploy"
+user-id = 128408
+start = "2022-08-04"
+end = "2027-12-24"
+notes = "ICU4X 議長(Shane F. Carr)"
+
+[[trusted.yoke]]
+criteria = "safe-to-deploy"
+user-id = 166196
+start = "2023-01-26"
+end = "2027-12-24"
+notes = "ICU4X maintainer. mozilla trusted until 2026/06"
+
+[[trusted.yoke-derive]]
+criteria = "safe-to-deploy"
+user-id = 166196
+start = "2023-01-26"
+end = "2027-12-24"
+notes = "ICU4X maintainer. mozilla trusted until 2026/06"
+
+[[trusted.zerotrie]]
+criteria = "safe-to-deploy"
+user-id = 128408
+start = "2023-09-23"
+end = "2027-12-24"
+notes = "ICU4X 議長(Shane F. Carr)"
+
+[[trusted.zerovec]]
+criteria = "safe-to-deploy"
+user-id = 166196
+start = "2023-01-26"
+end = "2027-12-24"
+notes = "ICU4X maintainer. mozilla trusted until 2026/06"
+
+[[trusted.zerovec-derive]]
+criteria = "safe-to-deploy"
+user-id = 166196
+start = "2023-01-26"
+end = "2027-12-24"
+notes = "ICU4X maintainer. mozilla trusted until 2026/06"
+
+[[trusted.zmij]]
+criteria = "safe-to-deploy"
+user-id = 3618
+start = "2025-12-18"
+end = "2027-12-23"
+notes = "mozilla and bytecode-alliance trust"
