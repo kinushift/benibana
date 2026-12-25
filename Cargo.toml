@@ -1,6 +1,6 @@
 [package]
 name = "benibana"
-version = "0.10.3"
+version = "0.10.4"
 edition = "2024"
 
 [dependencies]
@@ -19,6 +19,7 @@ codegen-units = 1
 [lints.rust]
 unsafe_code = "forbid"
 
+# cargo clippy --all-targets --features builder
 [lints.clippy]
 missing_errors_doc = "allow"
 pedantic = { level = "warn", priority = -1 }
