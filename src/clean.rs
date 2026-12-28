@@ -8,7 +8,10 @@ use crate::{
 
 // 重い処理の前にバイト数だけで明らかに大きすぎる入力を弾く。
 // 1文字は最大12パーツ×4バイト = 48バイトとし、上限×48を超えると異常である。(unicodeの絵文字の結合がMax10個だが、マージンのため12)
-pub(crate) fn is_over_limit_bytes(raw_text: &str, max_chars: usize) -> Result<(), BenibanaError> {
+pub(crate) fn check_over_limit_bytes(
+    raw_text: &str,
+    max_chars: usize,
+) -> Result<(), BenibanaError> {
     let raw_text_usize = raw_text.len();
 
     // オーバーしているなら
