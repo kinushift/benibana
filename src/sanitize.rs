@@ -1,6 +1,6 @@
 use crate::{
     BenibanaError,
-    clean::{check_grapheme, is_over_limit_bytes, text_replace_retain, trim_in_place},
+    clean::{check_grapheme, check_over_limit_bytes, text_replace_retain, trim_in_place},
     normalize::normalize,
 };
 
@@ -12,7 +12,7 @@ pub(crate) fn sanitize(
     apply_nfkc: bool,
     katakana_to_hiragana: bool,
 ) -> Result<String, BenibanaError> {
-    is_over_limit_bytes(&text, max_chars)?;
+    check_over_limit_bytes(&text, max_chars)?;
 
     // &mut Stringで渡すと元のStringを書き換えるためメモリ確保がしなくてよい
     text_replace_retain(&mut text, allow_new_line);
