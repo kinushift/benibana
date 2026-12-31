@@ -83,14 +83,17 @@ pub(crate) fn check_grapheme(text: String, max_chars: usize) -> Result<String, B
 
             let is_joiner = matches!(c, '\u{200C}' | '\u{200D}');
 
-            if is_variation_selector && prev_variation_selector {
+            // 異体字セレクタが連続 or ZWJ & ZWNJの後ろについていないか
+            if is_variation_selector && (prev_variation_selector || prev_joiner) {
                 return Err(BenibanaError::InvalidCharacter);
             }
 
+            // ZWJ & ZWNJが連続していないか
             if is_joiner && prev_joiner {
                 return Err(BenibanaError::InvalidCharacter);
             }
 
+            // ivsがCJK統合漢字の後ろについているか
             if is_ivs && !is_unified_ideograph(prev_scalar) {
                 return Err(BenibanaError::InvalidCharacter);
             }
