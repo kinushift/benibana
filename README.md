@@ -11,7 +11,7 @@
 
 nfkc正規化と、カタカナを平仮名に変換することが可能。
 
-[char_rules.rs](src/char_rules.rs) についてはUnicode 18.0.0を参照、依存クレートについてはUnicode 17.0.0をサポート。（char_rules.rsが使用している範囲では `U+2B81E` を除き、17.0.0と18.0.0で変更がないことを確認済みです。）
+[char_rules.rs](src/char_rules.rs)、および依存クレートはすべて、Unicode `18.0.0` をサポートしています。
 
 ## 関数
 ```rust
