@@ -82,4 +82,4 @@ pub fn sanitize_nfkc_jp_text(text: String, max_chars: usize) -> Result<String, B
 - 花言葉である「包容力 ・ 化粧」という言葉をもとに、制御文字や、悪意ある文字を受け止めるクッション(包容力)として、また、きれいな文字に化粧するという思いが込められています。
 
 ## コピーライト
-Copyright © 2026 Kinushift. All rights reserved.
+Copyright © 2026-2027 Kinushift. All rights reserved.
